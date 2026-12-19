@@ -72,7 +72,7 @@ The project follows the Extract, Transform, Load (ETL) process.
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/Kgomotso03/python-data-extraction-pipeline.git
 ```
 
 ### 2. Navigate to the project directory
